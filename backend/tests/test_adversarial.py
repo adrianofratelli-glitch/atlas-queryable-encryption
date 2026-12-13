@@ -42,7 +42,7 @@ def cliente():
     "abcdefghijk",            # 11 caracteres, zero dígitos: virava busca por ""
     "999abc45678",            # mistura
     '{"$gt": ""}xx',          # operador como texto
-    "9994375016​2",      # zero-width no meio
+    "9994375016\u200b2",      # zero-width no meio
     "٩٩٩٤٣٧٥٠١٦٢",            # dígitos arábicos: isdigit() aceita, o seed não tem
     "999437501622",           # 12 dígitos
 ])
