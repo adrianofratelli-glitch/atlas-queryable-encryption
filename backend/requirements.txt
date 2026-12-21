@@ -1,5 +1,5 @@
-fastapi==0.165.0
-uvicorn==0.55.0
+fastapi==0.166.0
+uvicorn==0.56.0
 # [encryption] traz o pymongocrypt. Instalar só `pymongo` dá ImportError no
 # import de encryption.py e parece problema de ambiente.
 pymongo[encryption]==4.20.2
